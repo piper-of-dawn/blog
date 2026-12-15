@@ -32,6 +32,15 @@ test('routes preserve source path, spaces, and casing', () => {
   );
 });
 
+test('the named homepage and legacy source both publish at the root with a profile title', () => {
+  for (const filename of ['Kumar Shantanu.md', 'index.md']) {
+    assert.equal(routeForMarkdown(filename), '/');
+    const output = transformMarkdown('Profile content', filename, new Set([filename]), new Set());
+    assert.match(output, /^---\ntitle: "Kumar Shantanu"\n---\n\nProfile content/u);
+  }
+  assert.equal(routeForMarkdown('People/Kumar Shantanu.md'), '/People/Kumar Shantanu/');
+});
+
 test('normal sync stays on the reviewed publication commit', () => {
   const manifest = {
     source: {
@@ -73,6 +82,32 @@ test('callouts omit standalone quotation marks', () => {
   const result = convertCalloutsAndHighlights('> [!note]\n> “\n> The car is running.\n> ”');
   assert.doesNotMatch(result, /> [“”]/u);
   assert.match(result, /> The car is running\./u);
+});
+
+test('callout conversion preserves paragraphs, display math, and list indentation', () => {
+  const result = convertCalloutsAndHighlights([
+    '> [!note] Example',
+    '> Formula',
+    '>',
+    '> $$',
+    '> x = y',
+    '> $$',
+    '>',
+    '> - First point',
+    '>   - Nested point',
+  ].join('\n'));
+  assert.equal(result, [
+    '> **Example**',
+    '>',
+    '> Formula',
+    '>',
+    '> $$',
+    '> x = y',
+    '> $$',
+    '>',
+    '> - First point',
+    '>   - Nested point',
+  ].join('\n'));
 });
 
 test('unsupported MkDocs fence labels are normalized for Shiki', () => {

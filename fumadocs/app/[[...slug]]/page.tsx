@@ -37,10 +37,14 @@ export default async function Page(props: PageProps<'/[[...slug]]'>) {
   const MDX = page.data.body;
   const isHome = !params.slug || params.slug.length === 0;
   const isQuestionNotes = page.data.title.endsWith('Question Notes');
+  const toc = page.data.toc.map((item) => ({
+    ...item,
+    title: <span className="toc-heading">{item.title}</span>,
+  }));
 
   return (
     <DocsPage
-      toc={page.data.toc}
+      toc={toc}
       full={page.data.full}
       className={isHome ? 'profile-home' : isQuestionNotes ? 'question-notes' : undefined}
     >

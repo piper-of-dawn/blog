@@ -25,6 +25,8 @@ export const APPROVED_EXTENSIONS = new Map([
   ['.svg', 'asset'],
 ]);
 
+const HOME_TITLE = 'Kumar Shantanu';
+
 const SENSITIVE_NAME = /(^|[-_. ])(diary|journal|private|personal|passwords?|credentials?|secrets?|resume|curriculum vitae|cv)([-_. ]|$)/i;
 const EMAIL = /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/giu;
 const HOME_PATH = /(?:\/home\/[^\s`"')]+|\/Users\/[^\s`"')]+|[A-Z]:\\Users\\[^\s`"')]+)/giu;
@@ -70,7 +72,7 @@ export function sha256(value) {
 
 export function routeForMarkdown(relativePath) {
   const withoutExtension = normalizeRelative(relativePath).replace(/\.md$/iu, '');
-  if (withoutExtension.toLowerCase() === 'index') return '/';
+  if (['index', HOME_TITLE.toLowerCase()].includes(withoutExtension.toLowerCase())) return '/';
   if (withoutExtension.toLowerCase().endsWith('/index')) {
     return `/${withoutExtension.slice(0, -6)}/`;
   }
@@ -127,6 +129,7 @@ function stripFrontmatter(markdown) {
 }
 
 function deriveTitle(markdown, relativePath, frontmatterTitle) {
+  if (routeForMarkdown(relativePath) === '/') return HOME_TITLE;
   if (frontmatterTitle) return frontmatterTitle;
   const heading = markdown.match(/^#\s+(.+?)\s*$/mu)?.[1];
   if (heading) return heading.replace(/[*_`]/gu, '').trim();
@@ -176,17 +179,14 @@ export function convertCalloutsAndHighlights(markdown) {
       index += 1;
     }
     const calloutBody = body.filter((bodyLine) => !/^\s*[“”"']\s*$/u.test(bodyLine));
-    const paragraph = calloutBody
-      .join(' ')
-      .replace(/\s+/gu, ' ')
-      .replace(/^[\s“"]+/u, '')
-      .replace(/[\s”"]+$/u, '')
-      .trim();
-    output.push(
-      `> **${title}**`,
-      '>',
-      ...(paragraph ? [`> ${paragraph}`] : []),
-    );
+    const first = calloutBody.findIndex((bodyLine) => bodyLine.trim());
+    const last = calloutBody.findLastIndex((bodyLine) => bodyLine.trim());
+    output.push(`> **${title}**`);
+    if (first !== -1) {
+      output.push('>', ...calloutBody.slice(first, last + 1).map((bodyLine) =>
+        bodyLine.trim() ? `> ${bodyLine}` : '>',
+      ));
+    }
   }
 
   return output.join('\n');

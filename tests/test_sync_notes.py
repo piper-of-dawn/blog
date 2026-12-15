@@ -31,3 +31,20 @@ def test_root_image_embed_is_rewritten_relative_to_note(tmp_path):
     )
 
     assert rewritten == "![Pasted image](../Pasted%20image.png)"
+
+
+def test_named_homepage_is_published_at_root(tmp_path, monkeypatch):
+    source = tmp_path / "source"
+    destination = tmp_path / "destination"
+    source.mkdir()
+    (source / "Kumar Shantanu.md").write_text("Profile content", encoding="utf-8")
+    (source / "index.md").write_text("Old profile content", encoding="utf-8")
+    monkeypatch.setattr(SYNC_NOTES, "SOURCE", source)
+    monkeypatch.setattr(SYNC_NOTES, "DESTINATION", destination)
+
+    SYNC_NOTES.main()
+
+    assert (destination / "index.md").read_text(encoding="utf-8") == (
+        "---\ntitle: Kumar Shantanu\n---\n\nProfile content"
+    )
+    assert not (destination / "Kumar Shantanu.md").exists()

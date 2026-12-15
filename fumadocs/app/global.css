@@ -467,7 +467,7 @@ article .prose h2::before {
 
 #nd-toc a[href*='#'] {
   display: grid;
-  grid-template-columns: 1.65rem minmax(0, 1fr);
+  grid-template-columns: 2rem minmax(0, 1fr);
   align-items: baseline;
   column-gap: 0.55rem;
   counter-increment: editorial-toc-section;
@@ -489,6 +489,11 @@ article .prose h2::before {
   font-size: 0.82rem;
   font-weight: 600;
   letter-spacing: 0.04em;
+}
+
+#nd-toc .toc-heading {
+  grid-column: 2;
+  grid-row: 1;
 }
 
 #nd-toc a[data-active='true'] {

@@ -28,6 +28,7 @@ EXCLUDED_DIRECTORIES = {
     "Archives",
     "Diary",
 }
+HOME_NOTE = Path("Kumar Shantanu.md")
 EXCLUDED_FILES = {"AGENT.md", "AGENTS.md"}
 OBSIDIAN_IMAGE = re.compile(r"!\[\[(?P<target>[^]|]+)(?:\|(?P<label>[^]]+))?\]\]")
 IMAGE_EXTENSIONS = {".avif", ".gif", ".jpeg", ".jpg", ".png", ".svg", ".webp"}
@@ -92,7 +93,10 @@ def main() -> None:
 
     copied = 0
     for source_file in source_files:
-        destination_file = DESTINATION / source_file.relative_to(SOURCE)
+        relative = source_file.relative_to(SOURCE)
+        if relative == Path("index.md") and (SOURCE / HOME_NOTE).is_file():
+            continue
+        destination_file = DESTINATION / ("index.md" if relative == HOME_NOTE else relative)
         destination_file.parent.mkdir(parents=True, exist_ok=True)
         if source_file.suffix.lower() == ".md":
             markdown = source_file.read_text(encoding="utf-8")
@@ -102,6 +106,8 @@ def main() -> None:
                 SOURCE,
                 assets,
             )
+            if relative in {HOME_NOTE, Path("index.md")}:
+                markdown = "---\ntitle: Kumar Shantanu\n---\n\n" + markdown
             destination_file.write_text(markdown, encoding="utf-8")
         else:
             shutil.copy2(source_file, destination_file)
