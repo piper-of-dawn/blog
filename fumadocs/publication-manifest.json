@@ -3,7 +3,7 @@
   "source": {
     "repository": "https://github.com/piper-of-dawn/KumarsNotes.git",
     "ref": "master",
-    "commit": "a99cea3d98815595a615a872c0206cfab7e56d6e"
+    "commit": "61793492ebaaf717f8035a32efe87b6ad438003b"
   },
   "publicIdentity": {
     "author": "Kumar Shantanu",
@@ -152,7 +152,7 @@
     },
     {
       "path": "CFA L1 Notes/CORPORATE ISSUERS/20-features-of-corporate-issuers.md",
-      "sha256": "008722cf970654d81880f79db61bb41017ba779ccb3d3ecdd70854762bd8c377",
+      "sha256": "ea07e0bb64ff3aafc6e52338abc19da32a30872b57f1f6795e73656c4a94ad48",
       "type": "content",
       "route": "/CFA L1 Notes/CORPORATE ISSUERS/20-features-of-corporate-issuers/"
     },
@@ -244,12 +244,6 @@
       "path": "CFA L1 Notes/ECONOMICS/lrtc.svg",
       "sha256": "4fb202144878aa740016793493d04eb6c0e1686f3d94ca720e8e26488cb3ac02",
       "type": "asset"
-    },
-    {
-      "path": "CFA L1 Notes/EQUITY/01-market-organization-and-structure (2).md",
-      "sha256": "8899b6a038a0daaf7f8f1b9fc1a77ae87b2efacc523a44dbe62da48d29f9a4e1",
-      "type": "content",
-      "route": "/CFA L1 Notes/EQUITY/01-market-organization-and-structure (2)/"
     },
     {
       "path": "CFA L1 Notes/EQUITY/01-market-organization-and-structure.md",
@@ -355,7 +349,7 @@
     },
     {
       "path": "CFA L1 Notes/FIXED INCOME/02 - Fixed-Income Cash Flows and Types.md",
-      "sha256": "a268543856d7b91e3d1257d37e1c04eb41cb69c1750a3c80b3790cd9af5d9317",
+      "sha256": "191076f8ac7c0bec721881c7b47a46d6025ede5ddaf6e01f614bf2747777000d",
       "type": "content",
       "route": "/CFA L1 Notes/FIXED INCOME/- Fixed-Income Cash Flows and Types/"
     },
@@ -367,7 +361,7 @@
     },
     {
       "path": "CFA L1 Notes/FIXED INCOME/04-fixed-income-markets-for-corporate-issuers.md",
-      "sha256": "165bfca7e4fa25249ec25b7194f2c2ca3118a851998fafb03b8f9483adecdbfb",
+      "sha256": "34b2a196cc2a4a4b3076a177967b6079a25eb052d4245000b3542e4aa0bf404f",
       "type": "content",
       "route": "/CFA L1 Notes/FIXED INCOME/04-fixed-income-markets-for-corporate-issuers/"
     },
@@ -385,13 +379,13 @@
     },
     {
       "path": "CFA L1 Notes/FIXED INCOME/08 - Yield and Yield Spread Measures for Floating-Rate Instruments.md",
-      "sha256": "ec3335a63e6ae7db8b48335cef430a04b0e6034a124368237f89be480a210a42",
+      "sha256": "04aae0a21ce7ab1baaa2cd8aa7ae165b4dba83cec19ba4d86ed00ccae96dd6de",
       "type": "content",
       "route": "/CFA L1 Notes/FIXED INCOME/- Yield and Yield Spread Measures for Floating-Rate Instruments/"
     },
     {
       "path": "CFA L1 Notes/FIXED INCOME/09-the-term-structure-of-interest-rates-spot-par-and-forward-curves.md",
-      "sha256": "d50e5e1255135e1f00fb2e732996db85b1872c8768f40886bde82e9fdd8888e4",
+      "sha256": "e937423bd35a3d69643dcfe6a47c1245b27da6f8d478f0e7d8e1bf5b4dd0896f",
       "type": "content",
       "route": "/CFA L1 Notes/FIXED INCOME/09-the-term-structure-of-interest-rates-spot-par-and-forward-curves/"
     },
@@ -451,7 +445,7 @@
     },
     {
       "path": "CFA L1 Notes/FIXED INCOME/19-mortgage-backed-security-mbs-instrument-and-market-features.md",
-      "sha256": "5c8238f421fb96273e235d9d21b3f6c2b342e2bfa1c42f3a9d6594d3dba2991b",
+      "sha256": "fcfd5137130aab36e00246f848eddada39b5fd12b3890e5f9071191af9a5a90e",
       "type": "content",
       "route": "/CFA L1 Notes/FIXED INCOME/19-mortgage-backed-security-mbs-instrument-and-market-features/"
     },
@@ -481,7 +475,7 @@
     },
     {
       "path": "CFA L1 Notes/FSA/06-analysis-of-inventories.md",
-      "sha256": "ccc2c68227e8dda261acbe7f22107c8ed4dfe5ff6bc3403dd2a61ddc8b8d4589",
+      "sha256": "034802215117da34bdeb19b74c2a38e33be788de64257dfe7a7c5bd8b68432ce",
       "type": "content",
       "route": "/CFA L1 Notes/FSA/06-analysis-of-inventories/"
     },
@@ -511,7 +505,7 @@
     },
     {
       "path": "CFA L1 Notes/FSA/11-financial-analysis-techniques.md",
-      "sha256": "f18daa9f5de0c50e34299b4537cde6941ac93ca99afe4ae42946eabd976bd6c9",
+      "sha256": "7f3b4f60d2467644eca8b1780eba75172e052c2b774aa73ca75d96280d2eb24c",
       "type": "content",
       "route": "/CFA L1 Notes/FSA/11-financial-analysis-techniques/"
     },
@@ -523,7 +517,7 @@
     },
     {
       "path": "CFA L1 Notes/FSA/2 - Analysing Income Statements.md",
-      "sha256": "dedbeddc4d8c1815cd1e12897e2cbbc1e73bc105505cffacccdcdac3fc2ff7a3",
+      "sha256": "77e2763c41a7b44d6b03ab78ee48fbe6943ed5ccc1f3dd7051f623666a3c4bc1",
       "type": "content",
       "route": "/CFA L1 Notes/FSA/- Analysing Income Statements/"
     },
@@ -581,7 +575,7 @@
     },
     {
       "path": "CFA Level II Notes/Corporate Issuers/Cost of Capital.md",
-      "sha256": "632650d6b659e4d095dbd4dfe9033d7432bf94ce9bace3eb73b9b5056862d41f",
+      "sha256": "3ff3cc66ec24652c4bfc466bfbeec4334f7859865c9c3bad01f492dd6858e3c0",
       "type": "content",
       "route": "/CFA Level II Notes/Corporate Issuers/Cost of Capital/"
     },
@@ -618,7 +612,7 @@
     },
     {
       "path": "CFA Level II Notes/Derivatives/LM1 - Pricing and Valuation of Forward Commitments - Question Notes.md",
-      "sha256": "9111141b87a58ecdaf74718dbb596249914ca0bce3ffa844d6b7570ab5538fd4",
+      "sha256": "78de1288c2831fef7f45e82b7e6ed5c8e9128d88319b88e8d993e40c1411a42e",
       "type": "content",
       "route": "/CFA Level II Notes/Derivatives/LM1 - Pricing and Valuation of Forward Commitments - Question Notes/"
     },
@@ -636,13 +630,13 @@
     },
     {
       "path": "CFA Level II Notes/Derivatives/Valuation of Contingent Claims.md",
-      "sha256": "4ea4b44795eac09f905e7fa4e9e4a69c985ab95947d1cb63385cb5f667127ffe",
+      "sha256": "cbae51a0049ba985167f23c8fad9ddd64ebd3c65cb52bd2e2c126eb5ed25a660",
       "type": "content",
       "route": "/CFA Level II Notes/Derivatives/Valuation of Contingent Claims/"
     },
     {
       "path": "CFA Level II Notes/ECONOMICS/Economic Growth.md",
-      "sha256": "111fa0c063188375101a92ebd09c1c45e085a4d8b23cb0bded310515635fbaf1",
+      "sha256": "a82c96443917f2b92a3dc0c3a43a6175a87f2c55274417cb2abd3f34f92c6f35",
       "type": "content",
       "route": "/CFA Level II Notes/ECONOMICS/Economic Growth/"
     },
@@ -654,33 +648,33 @@
     },
     {
       "path": "CFA Level II Notes/ECONOMICS/Exchange Rate.md",
-      "sha256": "8fa757abbc03be8287ea59e14b5109b6068e12e768379415d52a2957d9d0b463",
+      "sha256": "8d512c122fca3bf0c380f06fa82a4f0fefd3ea04301f6c123ac43a2f11fc3873",
       "type": "content",
       "route": "/CFA Level II Notes/ECONOMICS/Exchange Rate/"
     },
     {
       "path": "CFA Level II Notes/EQUITY VALUATION/LM3 - Free Cash Flow Valuation - Question Notes.md",
-      "sha256": "3d21ebd4aa7494b666fa13a20dac1ab99157886296a918eb65af6752b17ef699",
+      "sha256": "fb250d9c11679aaefb2274e7eab82057732f93f05be7cc67ab38a2a21ad6b581",
       "type": "content",
       "route": "/CFA Level II Notes/EQUITY VALUATION/LM3 - Free Cash Flow Valuation - Question Notes/"
     },
     {
       "path": "CFA Level II Notes/EQUITY VALUATION/LM4 - Market-Based Valuation - Explainer.md",
-      "sha256": "ad06ad3e1b611485f6ced9003582c23ebb950da7d0dfbe7afcff3076f2b35a9f",
+      "sha256": "bd76054b58d5e75a1a9f993e4df2ae654d57dc53a321567f061af4932374c096",
       "type": "content",
       "route": "/CFA Level II Notes/EQUITY VALUATION/LM4 - Market-Based Valuation - Explainer/"
     },
     {
-      "path": "CFA Level II Notes/EQUITY VALUATION/Residual Income.md",
-      "sha256": "fe7ede327529e0a7c86ae331278e67087e44f8bccbb9ac0aad8ac70e25705d8f",
-      "type": "content",
-      "route": "/CFA Level II Notes/EQUITY VALUATION/Residual Income/"
-    },
-    {
-      "path": "CFA Level II Notes/EQUITY VALUATION/Untitled.md",
+      "path": "CFA Level II Notes/EQUITY VALUATION/Reasons to Value a Privately Held Company.md",
       "sha256": "4cf8f146498ccf4c5cad8458cbb73b3a3dc15143fbefbead09ef154e5f496381",
       "type": "content",
-      "route": "/CFA Level II Notes/EQUITY VALUATION/Untitled/"
+      "route": "/CFA Level II Notes/EQUITY VALUATION/Reasons to Value a Privately Held Company/"
+    },
+    {
+      "path": "CFA Level II Notes/EQUITY VALUATION/Residual Income.md",
+      "sha256": "961ee64af346a7c503d559daffdea21e6d4e5a6fde8c79815a08b5252f9b170b",
+      "type": "content",
+      "route": "/CFA Level II Notes/EQUITY VALUATION/Residual Income/"
     },
     {
       "path": "CFA Level II Notes/ETHICS/GIPS.md",
@@ -732,13 +726,19 @@
     },
     {
       "path": "CFA Level II Notes/FIXED INCOME/Credit Default Swaps.md",
-      "sha256": "3f53f9117ea1449cf9b69524c066544a5f492e4f05dc57d0ad8cc0d313b4b342",
+      "sha256": "59f676af884ebe11a248d2b897d66eb5e230cf18937a8f20d00dbb336631eeba",
       "type": "content",
       "route": "/CFA Level II Notes/FIXED INCOME/Credit Default Swaps/"
     },
     {
+      "path": "CFA Level II Notes/FIXED INCOME/Forward Pricing and Spot Rate Bootstrapping.md",
+      "sha256": "2e84a0b43a52164ab7fd80eda3044520f697e324d5d027e5fb4b4315fd2d90b8",
+      "type": "content",
+      "route": "/CFA Level II Notes/FIXED INCOME/Forward Pricing and Spot Rate Bootstrapping/"
+    },
+    {
       "path": "CFA Level II Notes/FIXED INCOME/LM3 - Valuation and Analysis of Bonds with Embedded Options - Question Notes.md",
-      "sha256": "888e59170b090b56ff6a7c085a0db92e6ec24c406124d78963f80db25e512e91",
+      "sha256": "0a280d58f549536e2afa673a2ea1a211f46932d631c00733353ad93a373976f7",
       "type": "content",
       "route": "/CFA Level II Notes/FIXED INCOME/LM3 - Valuation and Analysis of Bonds with Embedded Options - Question Notes/"
     },
@@ -749,12 +749,6 @@
       "route": "/CFA Level II Notes/FIXED INCOME/Term Structure and Interest Rate Dynamics/"
     },
     {
-      "path": "CFA Level II Notes/FIXED INCOME/Untitled.md",
-      "sha256": "0731aff2f73474709311b5e0a42d8d6dab4e14839119bb2d7d80853d0f200558",
-      "type": "content",
-      "route": "/CFA Level II Notes/FIXED INCOME/Untitled/"
-    },
-    {
       "path": "CFA Level II Notes/FIXED INCOME/Valuation and Analysis of Bonds with Embedded Options.md",
       "sha256": "6870ae25fa2ebbf42b6eec10d5ee2064c65d693e3908d1bca97b7d365dc44f8f",
       "type": "content",
@@ -762,13 +756,13 @@
     },
     {
       "path": "CFA Level II Notes/FSA/Defined Contribution and Defined Benefit Plans.md",
-      "sha256": "7ef2146939e62f28a31333ca24743306213c8a980a706d05064cdf66e27904b9",
+      "sha256": "86296cb35fa0ac13061ebcc1879f90a13408cba9541d1a7cc9f6931c5fe4c4e0",
       "type": "content",
       "route": "/CFA Level II Notes/FSA/Defined Contribution and Defined Benefit Plans/"
     },
     {
       "path": "CFA Level II Notes/FSA/FSA Survival Guide.md",
-      "sha256": "d080441f8725e7fd98c82ea43cc59c1341206b83a47318aee959abe6758d351a",
+      "sha256": "c95929d626c295441f574a374a25d4efc8c7761d49424a37d0114c5a2498d008",
       "type": "content",
       "route": "/CFA Level II Notes/FSA/FSA Survival Guide/"
     },
@@ -786,7 +780,7 @@
     },
     {
       "path": "CFA Level II Notes/FSA/Joint Ventures.md",
-      "sha256": "454014f2667abb60df640da4f2e3202a205d54eb583dc33771da51a499112ae1",
+      "sha256": "fd1dff37bb59cda4456d4a7eefb7d977795c2c98b3b8c66df408d6630ca3ab92",
       "type": "content",
       "route": "/CFA Level II Notes/FSA/Joint Ventures/"
     },
@@ -828,7 +822,7 @@
     },
     {
       "path": "CFA Level II Notes/FSA/Treasury Stock Method.md",
-      "sha256": "54486f3397ebab669f89c461140832dbee693cc64acf15ca196b55e2be70e4ac",
+      "sha256": "9b9c1abdc3ed339ac0d8b830e07a993bf488d99a96ec486be1430281ef9fe7e4",
       "type": "content",
       "route": "/CFA Level II Notes/FSA/Treasury Stock Method/"
     },
@@ -840,25 +834,25 @@
     },
     {
       "path": "CFA Level II Notes/PORTFOLIO MANAGEMENT/LM2 - Analysis of Active Portfolio Management - Question Notes.md",
-      "sha256": "e0771577d4823bac10cf04f3ffeb0e5dad519651812927365ed82f96bbf6ee83",
+      "sha256": "b788bee492aaae65fa20ca88b0b948c2cb776eb11b8ec194ff6ddbf4b3d8535b",
       "type": "content",
       "route": "/CFA Level II Notes/PORTFOLIO MANAGEMENT/LM2 - Analysis of Active Portfolio Management - Question Notes/"
     },
     {
       "path": "CFA Level II Notes/PORTFOLIO MANAGEMENT/LM2 - Analysis of Active Portfolio Management.md",
-      "sha256": "7f81c7177c83a2ad77c690aff0def1973c25a73e5f2c443200240aac179ef227",
+      "sha256": "a5ba43a08ab692e4a3bbe9f1057bb8eb2578aef99d42fdb136219f4a9aad6483",
       "type": "content",
       "route": "/CFA Level II Notes/PORTFOLIO MANAGEMENT/LM2 - Analysis of Active Portfolio Management/"
     },
     {
       "path": "CFA Level II Notes/PORTFOLIO MANAGEMENT/LM3 - Exchange-Traded Funds - Question Notes.md",
-      "sha256": "17797799250864ea6a78c32b32712613076ce4e534cc8620ba523f4c28a50399",
+      "sha256": "2c4d7cc03929a1a9d4e31997ac2e2d751aafa43ae138e5b66e17d73936d4674f",
       "type": "content",
       "route": "/CFA Level II Notes/PORTFOLIO MANAGEMENT/LM3 - Exchange-Traded Funds - Question Notes/"
     },
     {
       "path": "CFA Level II Notes/PORTFOLIO MANAGEMENT/Managing Market Risk.md",
-      "sha256": "cb78dc2c178ac7b9e0efbb2d68aeac4c34094edc6694dc1503740f6c05dfee32",
+      "sha256": "8fd2309ee6f05e3204c5fd2ea8314cb41b4c5594ce9e2b0a08bee10aef51e314",
       "type": "content",
       "route": "/CFA Level II Notes/PORTFOLIO MANAGEMENT/Managing Market Risk/"
     },
@@ -870,7 +864,7 @@
     },
     {
       "path": "Competitive Probability/BasketBall Practice.md",
-      "sha256": "9e857af973c8eabe7092a827ea1cd2eaf45333d642188ebe938f1696e828c452",
+      "sha256": "066800afdf2159b846186f70a997329df2e15efae778f660e970f4971676c651",
       "type": "content",
       "route": "/Competitive Probability/BasketBall Practice/"
     },
@@ -894,7 +888,7 @@
     },
     {
       "path": "Competitive Probability/Coupon Collector.md",
-      "sha256": "061441fe4a29244dae4855e8ceb6ca4b54f6b7d3be546cb735154caaddabe0a0",
+      "sha256": "f0ab15fd53780c9bd60309267da117d8f6c87bd7f021fbe2f018e45f12629ab3",
       "type": "content",
       "route": "/Competitive Probability/Coupon Collector/"
     },
@@ -942,7 +936,7 @@
     },
     {
       "path": "Dark Arts/The Intramonth Momentum Cycle.md",
-      "sha256": "fd83dbbdbde7999f3894e8ada7d93ff17cf87ecae9ff38a6394e38f9b163e528",
+      "sha256": "048dcf5fa4bbbb0d75c903983ea63b2681ebae8b2dd531553ef0eea3f3426614",
       "type": "content",
       "route": "/Dark Arts/The Intramonth Momentum Cycle/"
     },
@@ -958,7 +952,7 @@
       "type": "asset"
     },
     {
-      "path": "index.md",
+      "path": "Kumar Shantanu.md",
       "sha256": "108cc11031f4d5b76fc5d33ff29c3ace0fc9f388d1951eceecf057b4fe563320",
       "type": "content",
       "route": "/"
@@ -1047,21 +1041,6 @@
       "route": "/LLM Engineering/Transformers 101/"
     },
     {
-      "path": "Pasted image 20260725201034.png",
-      "sha256": "5b9b10a3b6c12efe02af26b137a2133f5667ac58a5ccf0d706883292acb4a484",
-      "type": "asset"
-    },
-    {
-      "path": "Pasted image 20260725202542.png",
-      "sha256": "e5abd00b06613a86eb2f4e5f5f18f6161e948b322f1637485ac24c53b242c953",
-      "type": "asset"
-    },
-    {
-      "path": "Pasted image 20260725202647.png",
-      "sha256": "e9826e30f7578e1da7d056399130e600c5a9d258621f0d53b88cc6dc4eb47bdb",
-      "type": "asset"
-    },
-    {
       "path": "Polish/Connectors.md",
       "sha256": "5ac6ef1e00e7a7304843742973ba9ed45ca60ffde9e95f9549c849ff15d68722",
       "type": "content",
@@ -1128,14 +1107,8 @@
       "route": "/Quant Finance/Linear Model of Returns/"
     },
     {
-      "path": "Quant Finance/Linear Regressions.md",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "type": "content",
-      "route": "/Quant Finance/Linear Regressions/"
-    },
-    {
       "path": "Quant Finance/Mean Variance Portfolio Optimization.md",
-      "sha256": "81abf6c00116d3fd709ca7472b7c32582356e9d6b6813afc0025dfe20fadd90d",
+      "sha256": "722418eaa87b5d08b799d8f5da74bde64aa066968465a22d2417085fee76d2c0",
       "type": "content",
       "route": "/Quant Finance/Mean Variance Portfolio Optimization/"
     },
@@ -1207,6 +1180,21 @@
       "sha256": "c3ba1a4dd60a172ebc9eb0c1adff5016c19cb0a2cce69e38718e83b5afe6c2ed",
       "type": "content",
       "route": "/WRITINGS/Doing Back Propagation by Hand/"
+    },
+    {
+      "path": "WRITINGS/Pasted image 20260725201034.png",
+      "sha256": "5b9b10a3b6c12efe02af26b137a2133f5667ac58a5ccf0d706883292acb4a484",
+      "type": "asset"
+    },
+    {
+      "path": "WRITINGS/Pasted image 20260725202542.png",
+      "sha256": "e5abd00b06613a86eb2f4e5f5f18f6161e948b322f1637485ac24c53b242c953",
+      "type": "asset"
+    },
+    {
+      "path": "WRITINGS/Pasted image 20260725202647.png",
+      "sha256": "e9826e30f7578e1da7d056399130e600c5a9d258621f0d53b88cc6dc4eb47bdb",
+      "type": "asset"
     },
     {
       "path": "WRITINGS/The Government Blinked. That Matters..md",
