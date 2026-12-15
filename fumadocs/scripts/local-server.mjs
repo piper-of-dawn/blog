@@ -10,20 +10,20 @@ function encodedFile(urlPath) {
   const clean = decodeURIComponent(urlPath.split('?')[0]).replace(/^\/+/, '');
   if (clean === '') return path.join(root, 'index.html');
   if (clean === 'api/search' || clean === 'api/search/') return path.join(root, 'api', 'search');
-  // Next exports bracketed chunk directories literally (e.g. `[[...slug]]`),
-  // so re-encoding these decoded URL segments would make valid browser URLs
-  // miss their files.
-  const segments = clean.split('/').filter(Boolean).map((segment) => segment.replaceAll(' ', '%20'));
-  const lastSegment = segments.at(-1) || '';
-  if (
-    clean.startsWith('_next/') ||
-    clean.startsWith('assets/') ||
-    lastSegment.endsWith('.txt') ||
-    lastSegment.endsWith('.html')
-  ) {
+  const segments = clean.split('/').filter(Boolean);
+  if (segments.includes('..')) throw new Error('Invalid asset or page path');
+
+  // Next stores assets under decoded names and exported page paths under encoded names.
+  if (clean.startsWith('_next/') || clean.startsWith('assets/')) {
     return path.join(root, ...segments);
   }
-  return path.join(root, ...(segments.length ? segments : ['index']), 'index.html');
+
+  const route = segments.map((segment) => encodeURI(segment));
+  const filename = segments.at(-1) || '';
+  if (filename.endsWith('.txt') || filename.endsWith('.html')) {
+    return path.join(root, ...route);
+  }
+  return path.join(root, ...route, 'index.html');
 }
 
 function contentType(file) {
